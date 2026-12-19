@@ -1,23 +1,24 @@
-# 👋 Hi, I'm M Shayan Faisal
+# I'm M Shayan Faisal
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Unity+Game+Developer+%F0%9F%8E%AE;Software+Engineer+%F0%9F%92%BB;Building+2D+%26+3D+Games;Turning+Ideas+Into+Interactive+Experiences" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  🎮 Unity Game Development | 💻 Software Engineering 
-</p>
 
 ---
 
-## 🚀 About Me
+## 💻 Full Stack Development
 
-I'm a Computer Science student and aspiring **Game Developer & Software Engineer**, passionate about building interactive games, solving technical problems, and developing practical software solutions.
-
-🎮 I work with Unity and C# to create 2D and 3D game experiences, explore gameplay mechanics, and bring ideas to life.
-
-💻 I also have experience with web development, databases, and software testing, giving me a broader understanding of the software development lifecycle.
-
+```diff
++ Object-Oriented Programming (OOP)
++ Data Structures & Algorithms
++ Clean Code & Code Reusability
++ JavaScript, Python, C & C++
++ React.js & Responsive Web Development
++ MySQL & MongoDB
++ Git & GitHub Version Control
++ Manual Software Testing & Debugging
+```
 
 ---
 
@@ -33,20 +34,7 @@ I'm a Computer Science student and aspiring **Game Developer & Software Engineer
 + Debugging, Testing & Problem Solving
 ```
 
-## 💻 Software Engineering
 
-```diff
-+ Object-Oriented Programming (OOP)
-+ Data Structures & Algorithms
-+ Clean Code & Code Reusability
-+ JavaScript, Python, C & C++
-+ React.js & Responsive Web Development
-+ MySQL & MongoDB
-+ Git & GitHub Version Control
-+ Manual Software Testing & Debugging
-```
-
----
 
 ## 🛠️ Tech Stack
 
@@ -58,15 +46,7 @@ I'm a Computer Science student and aspiring **Game Developer & Software Engineer
 
 
 
-## 📈 My Development Mindset
 
-- 🧩 Break complex problems into manageable solutions.
-- 🎯 Focus on gameplay, functionality, and user experience.
-- 🤖 Use AI tools thoughtfully to support development and learning.
-- 📚 Keep improving my programming and software engineering skills.
-- 🤝 Stay open to collaboration, feedback, and new challenges.
-
----
 
 ## 🤝 Let's Connect
 
